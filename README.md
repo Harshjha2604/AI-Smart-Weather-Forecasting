@@ -6,6 +6,12 @@ The AI-Based Smart Weather Forecasting System is a Python-based web application 
 
 The system uses the Open-Meteo API to collect weather data and Streamlit to provide an interactive dashboard.
 
+## 🌐 Live Demo
+
+**Try the application here:**
+
+[https://ai-smart-weather-forecasting-4agaynrcnbrlqew8tpqeuw.streamlit.app/](https://ai-smart-weather-forecasting-4agaynrcnbrlqew8tpqeuw.streamlit.app/)
+
 ## 🎯 Objectives
 
 - Provide real-time weather information.
